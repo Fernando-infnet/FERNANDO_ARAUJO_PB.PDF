@@ -20,7 +20,7 @@
 ---
 
 ### 🧠 TP4
-📄 [Acessar TP4 (PDF)](https://github.com/Fernando-infnet/FERNANDO_ARAUJO_PB_TP4.PDF)
+📌 Repositório: [TP4 no GitHub](https://github.com/Fernando-infnet/FERNANDO_ARAUJO_PB_TP4.PDF)
 
 ---
 
